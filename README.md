@@ -1,7 +1,9 @@
 # diffmit
 
 Visualizador desktop de histórico e diffs git, no estilo da extensão
-Git Graph do VS Code.
+[Git Graph](https://github.com/mhutchie/vscode-git-graph) do VS Code.
+
+![screenshot](/assets/screenshot.png)
 
 - Grafo com a árvore inteira de commits (todas as branches, ou uma escolhida), com busca.
 - Selecione um commit para ver os detalhes e a árvore de arquivos alterados.
