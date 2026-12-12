@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=diffmit
+GenericName=Git History Viewer
+GenericName[pt_BR]=Visualizador de histórico Git
+Comment=Browse the commit graph and full-file diffs of a git repository
+Comment[pt_BR]=Veja o grafo de commits e os diffs de um repositório git
+Exec=diffmit %f
+Icon=@ICON@
+Terminal=false
+Categories=Development;RevisionControl;
+Keywords=git;diff;commit;history;graph;
+StartupWMClass=diffmit

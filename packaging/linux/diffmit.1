@@ -1,0 +1,39 @@
+.TH DIFFMIT 1 "dezembro de 2026" "diffmit 1.0.0" "Comandos do usuário"
+.SH NOME
+diffmit \- visualizador de histórico e diffs git (estilo Git Graph)
+.SH SINOPSE
+.B diffmit
+.RI [ repositório ]
+.br
+.B diffmit \-\-version
+.SH DESCRIÇÃO
+Abre uma janela com o grafo de commits de todas as branches do
+.IR repositório
+(padrão: a pasta atual ou o último repositório aberto).
+Ao selecionar um commit, mostra seus detalhes e os arquivos alterados;
+ao clicar num arquivo, abre uma aba com o arquivo inteiro lado a lado,
+versão antiga à esquerda e nova à direita.
+.SH ATALHOS
+.TP
+.B F7 / Shift+F7
+próxima / anterior alteração no diff
+.TP
+.B Ctrl+W
+fecha a aba atual
+.TP
+.B Ctrl+G
+volta ao grafo
+.TP
+.B Ctrl+F
+numa aba de diff, busca texto no arquivo; no grafo, busca commits por mensagem, autor ou hash
+.TP
+.B F3 / Shift+F3
+próxima / anterior ocorrência da busca no diff
+.TP
+.B Ctrl+Shift+F
+busca commits (de qualquer aba)
+.TP
+.B F5
+recarrega
+.SH REQUISITOS
+git, Python 3.8+ e PyQt6.
